@@ -354,6 +354,7 @@ add("flags", """flag-afghanistan flag-aland-islands flag-albania flag-algeria fl
 add("ai", "sarvam sarvam-wordmark")
 add("corp", "google-2025")
 add("social", "google-chat-2026")
+add("ai", "browserbase parallel")
 add("prod", "google-gmail-2026 google-calendar-2026 google-drive-2026 google-meet-2026 google-docs-2026 google-sheets-2026 google-slides-2026 google-forms-2026 google-keep-2026 google-tasks-2026")
 add("ai", "codemod codemod-wordmark")
 add("corp", "mtn")
