@@ -361,6 +361,7 @@ add("corp", "mtn")
 add("pay", "gtco mpesa zenith-bank moniepoint")
 add("shop", "takealot")
 add("ai", "llmgateway llmgateway-wordmark")
+add("ai", "exa")
 # ============================================================
 
 
