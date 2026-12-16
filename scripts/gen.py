@@ -364,6 +364,7 @@ add("ai", "llmgateway llmgateway-wordmark")
 add("ai", "exa")
 add("ai", "context-dev")
 add("ai", "supermemory")
+add("dev", "docker-new docker-new-wordmark")
 # ============================================================
 
 
