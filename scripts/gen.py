@@ -363,6 +363,7 @@ add("shop", "takealot")
 add("ai", "llmgateway llmgateway-wordmark")
 add("ai", "exa")
 add("ai", "context-dev")
+add("ai", "supermemory")
 # ============================================================
 
 
